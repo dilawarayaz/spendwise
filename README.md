@@ -40,7 +40,7 @@ npm start
 
 ## 🌐 Live Demo
 
-https://spendwise.vercel.app/
+https://spendwise-dilawars-projects-825d5766.vercel.app/
 
 > Note: if the bare domain above is taken, the live deployment is at the team-scoped Vercel URL listed in the repository description.
 
